@@ -1,0 +1,4 @@
+{
+  "name": "Skills: Code with GitHub Copilot",
+  "install": "bash .cursor/install.sh"
+}
